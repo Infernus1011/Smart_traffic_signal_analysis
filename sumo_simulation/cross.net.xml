@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<net xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/net_file.xsd" version="1.18">
+    <edge id="E0" from="J0" to="J1" priority="1" numLanes="2" speed="13.89"/>
+    <edge id="E1" from="J1" to="J0" priority="1" numLanes="2" speed="13.89"/>
+    <edge id="E2" from="J1" to="J2" priority="1" numLanes="2" speed="13.89"/>
+    <edge id="E3" from="J2" to="J1" priority="1" numLanes="2" speed="13.89"/>
+    <edge id="E4" from="J2" to="J3" priority="1" numLanes="2" speed="13.89"/>
+    <edge id="E5" from="J3" to="J2" priority="1" numLanes="2" speed="13.89"/>
+    <edge id="E6" from="J3" to="J0" priority="1" numLanes="2" speed="13.89"/>
+    <edge id="E7" from="J0" to="J3" priority="1" numLanes="2" speed="13.89"/>
+    <edge id="E8" from="J0" to="n1" priority="1" numLanes="1" speed="13.89"/>
+    <edge id="E9" from="n1" to="J0" priority="1" numLanes="1" speed="13.89"/>
+    <edge id="E10" from="J1" to="n2" priority="1" numLanes="1" speed="13.89"/>
+    <edge id="E11" from="n2" to="J1" priority="1" numLanes="1" speed="13.89"/>
+    <edge id="E12" from="J2" to="n3" priority="1" numLanes="1" speed="13.89"/>
+    <edge id="E13" from="n3" to="J2" priority="1" numLanes="1" speed="13.89"/>
+    <edge id="E14" from="J3" to="n4" priority="1" numLanes="1" speed="13.89"/>
+    <edge id="E15" from="n4" to="J3" priority="1" numLanes="1" speed="13.89"/>
+    
+    <junction id="J0" type="traffic_light" x="0.0" y="0.0" tl="TL1" incLanes="E1_0 E1_1 E7_0 E7_1" intLanes="E0_0 E0_1 E7_0 E9_0" />
+    <junction id="J1" type="traffic_light" x="500.0" y="0.0" tl="TL2" incLanes="E0_0 E0_1 E3_0 E3_1" intLanes="E2_0 E2_1 E1_0 E1_1" />
+    <junction id="J2" type="traffic_light" x="500.0" y="500.0" tl="TL3" incLanes="E2_0 E2_1 E5_0 E5_1" intLanes="E4_0 E4_1 E3_0 E3_1" />
+    <junction id="J3" type="traffic_light" x="0.0" y="500.0" tl="TL4" incLanes="E4_0 E4_1 E6_0 E6_1" intLanes="E6_0 E6_1 E5_0 E5_1" />
+    <junction id="n1" type="priority" x="-100.0" y="0.0"/>
+    <junction id="n2" type="priority" x="600.0" y="0.0"/>
+    <junction id="n3" type="priority" x="600.0" y="600.0"/>
+    <junction id="n4" type="priority" x="-100.0" y="600.0"/>
+    
+    <connection from="E0" to="E2" via="E0->E2" lane="0_0" tl="" />
+    <connection from="E1" to="E7" via="E1->E7" lane="0_0" tl="" />
+    <connection from="E2" to="E4" via="E2->E4" lane="0_0" tl="" />
+    <connection from="E3" to="E1" via="E3->E1" lane="0_0" tl="" />
+    <connection from="E4" to="E6" via="E4->E6" lane="0_0" tl="" />
+    <connection from="E5" to="E3" via="E5->E3" lane="0_0" tl="" />
+    <connection from="E6" to="E8" via="E6->E8" lane="0_0" tl="" />
+    <connection from="E7" to="E9" via="E7->E9" lane="0_0" tl="" />
+    <connection from="E0" to="E1" via="E0->E1" lane="0_0" tl="TL1" />
+    <connection from="E7" to="E0" via="E7->E0" lane="0_0" tl="TL1" />
+    <connection from="E2" to="E3" via="E2->E3" lane="0_0" tl="TL2" />
+    <connection from="E1" to="E2" via="E1->E2" lane="0_0" tl="TL2" />
+    <connection from="E4" to="E5" via="E4->E5" lane="0_0" tl="TL3" />
+    <connection from="E3" to="E4" via="E3->E4" lane="0_0" tl="TL3" />
+    <connection from="E6" to="E7" via="E6->E7" lane="0_0" tl="TL4" />
+    <connection from="E5" to="E6" via="E5->E6" lane="0_0" tl="TL4" />
+
+    <trafficlight id="TL1" type="static">
+        <phase duration="30" state="GGGrrr"/>
+        <phase duration="5" state="yyyrrr"/>
+        <phase duration="30" state="rrGrrr"/>
+        <phase duration="5" state="rryrrr"/>
+        <phase duration="30" state="rrGGrr"/>
+        <phase duration="5" state="rryyrr"/>
+        <phase duration="30" state="rrrrGG"/>
+        <phase duration="5" state="rrrryy"/>
+    </trafficlight>
+</net>

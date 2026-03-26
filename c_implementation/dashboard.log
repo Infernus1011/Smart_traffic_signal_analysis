@@ -1,0 +1,50 @@
+
+[Mon Mar 23 15:40:36 2026
+] Dashboard Update - Elapsed: 1.0s
+Controllers: 1 | Packets: 4 | Throughput: 1.05 Kbps
+  TSC-001      ONLINE   0          0.0      UNKNOWN 
+
+[Mon Mar 23 15:40:38 2026
+] Dashboard Update - Elapsed: 3.0s
+Controllers: 1 | Packets: 9 | Throughput: 0.80 Kbps
+  TSC-001      ONLINE   4          10.0     GREEN   
+
+[Mon Mar 23 15:40:39 2026
+] Dashboard Update - Elapsed: 4.0s
+Controllers: 1 | Packets: 13 | Throughput: 0.86 Kbps
+  TSC-001      ONLINE   34         85.0     RED     
+
+[Mon Mar 23 15:40:40 2026
+] Dashboard Update - Elapsed: 5.0s
+Controllers: 1 | Packets: 18 | Throughput: 0.97 Kbps
+  TSC-001      ONLINE   11         27.5     YELLOW  
+
+[Mon Mar 23 15:40:41 2026
+] Dashboard Update - Elapsed: 6.0s
+Controllers: 1 | Packets: 22 | Throughput: 0.98 Kbps
+  TSC-001      ONLINE   38         95.0     RED     
+
+[Mon Mar 23 15:40:42 2026
+] Dashboard Update - Elapsed: 7.0s
+Controllers: 1 | Packets: 27 | Throughput: 1.04 Kbps
+  TSC-001      ONLINE   0          0.0      GREEN   
+
+[Mon Mar 23 15:40:43 2026
+] Dashboard Update - Elapsed: 8.0s
+Controllers: 1 | Packets: 31 | Throughput: 1.05 Kbps
+  TSC-001      ONLINE   205        512.5    GREEN   
+
+[Mon Mar 23 15:40:44 2026
+] Dashboard Update - Elapsed: 9.0s
+Controllers: 1 | Packets: 36 | Throughput: 1.09 Kbps
+  TSC-001      ONLINE   59         147.5    RED     
+
+[Mon Mar 23 15:40:46 2026
+] Dashboard Update - Elapsed: 11.0s
+Controllers: 1 | Packets: 40 | Throughput: 0.99 Kbps
+  TSC-001      ONLINE   181        452.5    GREEN   
+
+[Mon Mar 23 15:40:47 2026
+] Dashboard Update - Elapsed: 12.0s
+Controllers: 1 | Packets: 44 | Throughput: 1.00 Kbps
+  TSC-001      ONLINE   73         182.5    RED     
